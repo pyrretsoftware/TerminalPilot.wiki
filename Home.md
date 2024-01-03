@@ -5,3 +5,5 @@
 * [MacOS](https://temp.axell.me)
 ## Documentation
 * [Commands](https://temp.axell.me)
+* [Features](https://temp.axell.me)
+* [Keyboard Shortcut](https://temp.axell.me)
